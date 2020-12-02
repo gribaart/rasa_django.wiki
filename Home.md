@@ -3,6 +3,7 @@ Welcome to the rasa_django wiki!
 # Quick Rasa Installation  
 You can install Rasa Open Source using pip (requires Python 3.6, 3.7 or 3.8).  
 `pip3 install rasa`  
+
 You are now ready to go! So what's next? You can create a new project by running  
 `rasa init`  
   
@@ -10,18 +11,25 @@ You are now ready to go! So what's next? You can create a new project by running
 "Getting command not found: rasa on using rasa commands"  
 
 I add ~/.local/bin to my $PATH in .bashrc, and It resolved the problem:  
+
 Go to the home directory:  
 `cd`  
+
 Find your file location (for me it was ./.bashrc):  
-`sudo find -name .bashrc`  
+`sudo find -name .bashrc` 
+ 
 Open .bashrc by nano:  
 `nano ./.bashrc`  
+
 Add next code at the end of the file:  
-`export PATH="$HOME/.local/bin:$PATH"`  
+`export PATH="$HOME/.local/bin:$PATH"`
+  
 Restart your shell.  
+
 To start bot in cmd:  
 `rasa shell`  
   
+
 # Django  
   
 django-admin start project project_name   

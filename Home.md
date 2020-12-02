@@ -44,6 +44,7 @@ start venv
   
 # Rasa Django  
 `rasa run -m models --enable-api --log-file out.log --cors "*"  --endpoints endpoints.yml --debug --auth-token None`  
+
 `python3 manage.py runserver`  
   
 

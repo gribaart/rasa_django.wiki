@@ -48,5 +48,9 @@ start venv
 `python3 manage.py runserver`  
   
 
+# Model
+
+![model](https://firebasestorage.googleapis.com/v0/b/copygeneral-f7c91.appspot.com/o/Untitled%20Diagram%20(2).jpg?alt=media&token=9dc65ed1-8f6e-41a9-a48a-6b84537a5ae2)
+
 
 

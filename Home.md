@@ -1,4 +1,5 @@
 Welcome to the rasa_django wiki!  
+https://docs.google.com/document/d/1xCZ-Wx1NZ5ZZk3Hku4q_IRDXMug06fFHEY5U3569bl8/edit?usp=sharing
 
 # Quick Rasa Installation  
 You can install Rasa Open Source using pip (requires Python 3.6, 3.7 or 3.8).  
